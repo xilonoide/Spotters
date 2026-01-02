@@ -5,6 +5,14 @@ Bring your streams to life—whether you're broadcasting solo or having a friend
 
 ---
 
+<p align="center">
+  <a href="https://www.paypal.me/xmasmusicsoft">
+    <img src="https://img.shields.io/badge/❤️_You can donate!-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donar">
+  </a>
+</p>
+
+---
+
 ##  Features
 
 -  **Animated Commentators**  
